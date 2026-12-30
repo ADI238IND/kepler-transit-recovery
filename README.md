@@ -1,3 +1,15 @@
+# Kepler transit detection and injection–recovery
+
+Aditya Singhal · Perihelion · Work in progress
+
+This repository starts from the [official teaching template](https://github.com/Nightwings24/exoplanet-transit-winter-project). The notebooks, package, scripts and tests below are the organisers' starter material. The examples are practice runs. The independent analysis and final report are pending.
+
+**AI disclosure.** ChatGPT helped set up the repository, document the setup, check dependencies, run the supplied tests and examples, check the starter search on Kepler data, and prepare the LaTeX template. The project guide requires participants to write their own code and report. This disclosure will need updating if further help is used.
+
+See [setup log](LOG.md) and [working report template](report/report.tex). The original guide follows. Its Colab badges open the upstream notebooks.
+
+---
+
 # Exoplanet Transit Detection: Winter Project
 
 **Astronomy Club · 4-week winter project · open to all UG and PG students · no experience required**
